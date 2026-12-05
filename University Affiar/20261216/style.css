@@ -79,3 +79,13 @@ h2.band{margin:2.6rem 0 .4rem;padding:.45rem .9rem;font-size:1.25rem;background:
 .imgnote{color:var(--muted);font-size:.85rem;margin:.2rem 0}
 .scan img{border-radius:2px}
 .pdfpage td.lg{min-width:15em}
+
+/* ---- 表格轉區塊 ---- */
+.ttl{font-weight:700;text-align:center;margin:.6rem 0}
+.rbs{margin:.4rem 0}
+.rb{border:1px solid var(--rule);border-radius:6px;margin:.9rem 0;overflow:hidden;break-inside:avoid-page}
+.rbk{background:var(--soft);font-weight:700;padding:.35rem .9rem;border-bottom:1px solid var(--rule)}
+.rbk span{color:var(--accent);margin-right:.6em;font-weight:400;font-size:.9rem}
+.rbf{padding:.55rem .9rem}.rbf+.rbf{border-top:1px dashed var(--rule)}
+.rbl{display:inline-block;font:700 .78rem/1.6 system-ui,"Noto Sans TC",sans-serif;color:var(--accent);border:1px solid var(--accent);border-radius:99px;padding:0 .6rem;margin-bottom:.25rem}
+.rbv{line-height:1.85}
